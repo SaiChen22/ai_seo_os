@@ -1,0 +1,907 @@
+
+        <!DOCTYPE html>
+        <html lang="zh-CN">
+            <head>
+                <meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+                <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+                <meta content="always" name="referrer">
+                <meta name="theme-color" content="#2932e1">
+                <link rel="shortcut icon" href="https://www.baidu.com/favicon.ico" type="image/x-icon" />
+                <link rel="icon" sizes="any" mask href="https://www.baidu.com/favicon.ico">
+                <link rel="dns-prefetch" href="//fyb-pc-static.cdn.bcebos.com"/>
+                <link rel="stylesheet" href="//fyb-pc-static.cdn.bcebos.com/static/font/noto-serif-sc/noto-serif-sc-700_998503c6.css" data-home-fonts="1" />
+                <meta name="keywords" content="百度热搜,百度热搜榜,百度搜索排行榜,搜索排行榜,百度热门搜索,今日热搜,今日热点,排行榜,热搜榜,热词榜,热门话题,网络热点,实时热点,热门事件,热点">
+                <meta name="description" content="百度热搜以数亿用户海量的真实数据为基础，通过专业的数据挖掘方法，计算关键词的热搜指数，旨在建立权威、全面、热门、时效的各类关键词排行榜，引领热词阅读时代。">
+                <title>百度热搜</title>
+                <style data-vue-ssr-id="20db8e82:0">
+.root_HSZDm {
+  min-height: 100vh;
+  padding-top: var(--home-header-height);
+  padding-bottom: var(--home-footer-height);
+  background-color: #fff;
+}
+.content_3EskZ {
+  transition: opacity 0.21s ease-in, transform 0.21s ease-in;
+}
+.skip-transition_RDCbD {
+  transition: none !important;
+}
+.entering_2m9Ee,
+.resuming_HzgPE,
+.interrupting_n3wHJ {
+  will-change: opacity, transform;
+}
+.entering_2m9Ee {
+  transition: none;
+  animation: viewIntro_bUR9a 0.49s ease both;
+}
+.exiting_3e75H {
+  will-change: opacity, transform;
+  opacity: 0;
+  transform: translateY(12px);
+}
+@keyframes viewIntro_bUR9a {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .content_3EskZ {
+    transition: none !important;
+  }
+  .entering_2m9Ee {
+    animation: none !important;
+  }
+}
+
+html,
+body {
+  height: 100%;
+  color: #222;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+button,
+input,
+img {
+  outline: 0;
+  border: 0;
+}
+button {
+  background-color: unset;
+}
+button,
+a {
+  cursor: pointer;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style: none;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  
+  overscroll-behavior-y: none;
+}
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+body {
+  --home-header-height: 80px;
+  --home-footer-height: 36px;
+  --text: #333;
+  --sub: #626675;
+  --gray: #848691;
+  --red: #f33;
+  --brand: #ff301c;
+  --hot1: #fd503e;
+  --hot2: #f60;
+  --hot3: #ff8200;
+  --tag-hot: #ff471a;
+  --tag-new: #ffb111;
+  --blue: #4e6ef2;
+  --line: #eee;
+  --serif: 'Noto Serif SC', 'Source Han Serif CN', 'Songti SC', serif;
+  --sans: 'PingFang SC', Arial, sans-serif;
+  --content: 1200px;
+  --home-side-gap: 36px;
+  
+  --home-page-min-width: calc(var(--content) + var(--home-side-gap) * 2);
+  min-width: var(--home-page-min-width);
+  margin: 0;
+  background-color: #fff;
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.4;
+  color: #333;
+  -webkit-font-smoothing: antialiased;
+}
+img {
+  max-width: 100%;
+}
+
+img[data-home-img][data-fallback='1'] {
+  object-fit: none;
+  object-position: center;
+  background-color: #f5f6fa;
+  transform: none !important;
+  transition: none;
+}
+
+[data-home-image-frame] {
+  position: relative;
+}
+[data-home-image-frame]:after {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  border: 0.5px solid rgba(220, 221, 224, 0.6);
+  border-radius: inherit;
+  content: '';
+  pointer-events: none;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+ol,
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+</style>
+<style data-vue-ssr-id="62558abe:0">
+.header_2vdoe {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 100;
+  width: 100%;
+  
+  min-width: var(--home-page-min-width);
+  height: var(--home-header-height);
+  background-color: #fff;
+}
+.line_21GZ6 {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: var(--content);
+  height: 1px;
+  background-color: #000;
+  opacity: 1;
+  transform-origin: center;
+  
+  transition: opacity 0.22s ease-out;
+}
+
+.header_2vdoe[data-indicator-ready='1'] .line_21GZ6 {
+  transition: transform 0.22s ease-out, opacity 0.22s ease-out;
+}
+.header_2vdoe[data-scrolled='1'] .line_21GZ6 {
+  opacity: 0.05;
+}
+.header_2vdoe[data-line-reset='1'] .line_21GZ6 {
+  transition: transform 0.45s cubic-bezier(0.22, 0.61, 0.36, 1), opacity 0.45s ease;
+}
+
+.header_2vdoe[data-resizing='1'] .line_21GZ6 {
+  transition: opacity 0.22s ease-out;
+}
+
+.header_2vdoe[data-resizing='1'] .indicator_3szWi {
+  transition: none;
+}
+.inner_n0MYR {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: var(--content);
+  height: 100%;
+  margin: 0 auto;
+}
+.left_2vDb5,
+.right_2h7X_,
+.tabs_gKjjL {
+  display: flex;
+  align-items: center;
+}
+.logo_UY6jL {
+  display: block;
+  height: 32px;
+  margin-right: 36px;
+}
+.logo_UY6jL .logo-icon_12FOB {
+  display: block;
+  width: 126px;
+  height: 32px;
+  background: url(//fyb-pc-static.cdn.bcebos.com/static/asset/design_logo_4f26010717df4cbfac77eb64a9f8514d.png) center / contain no-repeat;
+}
+.tabs_gKjjL {
+  position: relative;
+  gap: 36px;
+}
+.tab_3H95T {
+  position: relative;
+  font-size: 14px;
+  line-height: 14px;
+  color: #848691;
+  transition: color 0.2s ease;
+}
+.tab_3H95T:hover {
+  color: #000;
+}
+.active_2phNj {
+  font-weight: 500;
+  color: #333;
+}
+.header_2vdoe[data-indicator-ready='0'] .tab_3H95T.active_2phNj:after {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  width: 14px;
+  height: 1.5px;
+  margin-left: -7px;
+  border-radius: 1.5px;
+  background-color: #f33;
+  content: '';
+}
+.indicator_3szWi {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 14px;
+  height: 1.5px;
+  pointer-events: none;
+  transition: transform 0.36s cubic-bezier(0.5, 0, 0.1, 1);
+}
+.indicator_3szWi > b {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 1.5px;
+  background-color: #f33;
+  transform-origin: center;
+}
+.snap_2ABgH {
+  transition: none;
+}
+.still_1GyBk {
+  transition: none;
+  visibility: hidden;
+}
+
+.indicator_3szWi[data-indicator-pulse='pulse-a'] > b {
+  animation: indicatorStretchA_3mkRh 0.36s ease;
+}
+.indicator_3szWi[data-indicator-pulse='pulse-b'] > b {
+  animation: indicatorStretchB_2SbWT 0.36s ease;
+}
+.right_2h7X_ {
+  gap: 15px;
+}
+.home_2rLIW {
+  font-size: 14px;
+  color: #333;
+}
+.home_2rLIW:hover {
+  color: #4e6ef2;
+}
+@keyframes indicatorStretchA_3mkRh {
+  0% {
+    transform: scaleX(1);
+  }
+  45% {
+    transform: scaleX(2.6);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+@keyframes indicatorStretchB_2SbWT {
+  0% {
+    transform: scaleX(1);
+  }
+  45% {
+    transform: scaleX(2.6);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .line_21GZ6 {
+    transition: none !important;
+  }
+  .intro_1RNgP .line_21GZ6,
+  [data-home-indicator][data-indicator-pulse] > b {
+    animation: none !important;
+  }
+}
+</style>
+<style data-vue-ssr-id="b4641d00:0">
+.user_kjOI2 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #333;
+  cursor: default;
+}
+.user_kjOI2:hover .popup_3kGIF {
+  display: block;
+}
+.user_kjOI2:hover .name_1wf29 {
+  color: #4e6ef2;
+}
+.name_1wf29 {
+  transition: color 0.2s ease;
+}
+.login_1Iq78 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 32px;
+  padding: 0 17px;
+  border-radius: 16px;
+  font-size: 14px;
+  line-height: 1;
+  background-color: #ebf0ff;
+  color: #4e6ef2;
+  transition: background-color 0.2s ease;
+}
+.login_1Iq78[data-login-loading='1'] {
+  opacity: 0.72;
+  cursor: wait;
+}
+.login_1Iq78:hover {
+  background-color: #dfe7ff;
+}
+.pop-mask {
+  width: 100% !important;
+  height: 100% !important;
+  opacity: 0.5 !important;
+}
+.avatar-frame_kZt6Q {
+  display: inline-flex;
+  flex: none;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+}
+.avatar_2Jf53 {
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #d8d8d8;
+  object-fit: cover;
+}
+.popup_3kGIF {
+  position: absolute;
+  top: 100%;
+  right: 50%;
+  z-index: 10;
+  display: none;
+  margin-right: -42px;
+  padding-top: 4px;
+}
+.menu_1E58m {
+  padding: 0 16px 16px;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+.menu_1E58m a {
+  display: block;
+  padding-top: 16px;
+  font-size: 13px;
+  line-height: 13px;
+  white-space: nowrap;
+  color: #333;
+}
+.menu_1E58m a:hover {
+  color: #315efb;
+}
+</style>
+<style data-vue-ssr-id="4dffd488:0">
+.category_3WNd4 {
+  width: 100%;
+}
+</style>
+<style data-vue-ssr-id="57a060ad:0">
+.rank_5MvxK {
+  width: var(--content);
+  margin: 0 auto;
+  padding-top: 42px;
+  padding-bottom: 48px;
+}
+.head_JrCEc {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.title_3VuyS {
+  font-family: 'Noto Serif SC', 'Songti SC', serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #000311;
+}
+.categories_n42IO {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  
+  margin-top: -6px;
+  margin-bottom: 24px;
+}
+.category_ovnOH {
+  height: 29px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 9px;
+  background-color: transparent;
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 29px;
+  color: #000311;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+.category_ovnOH:hover,
+.active_1yv-e {
+  background-color: #f5f6fa;
+  font-weight: 500;
+  color: #4e6ef2;
+}
+.list-region_2-lwC {
+  position: relative;
+  min-height: 320px;
+}
+
+.exiting_3fsyK,
+.enter-pending_3gsS3,
+.entering_1tDOc {
+  will-change: opacity, transform;
+}
+.loading_3u4Bt {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 320px;
+  background-color: #fff;
+}
+.exiting_3fsyK {
+  animation: viewExit_2esBv 0.21s ease-in both;
+}
+.enter-pending_3gsS3 {
+  opacity: 0;
+  transform: translateY(12px);
+}
+.entering_1tDOc {
+  animation: viewIntro_2zlTF 0.49s ease both;
+}
+.row_Yup3s {
+  display: flex;
+  align-items: stretch;
+  margin-bottom: 36px;
+}
+.row_Yup3s:last-child {
+  margin-bottom: 0;
+}
+.cover_3X0P7 {
+  display: block;
+  overflow: hidden;
+  flex: none;
+  width: 112px;
+  height: 149px;
+  margin-right: 18px;
+  border-radius: 9px;
+  background-color: #eee;
+}
+.cover-ph_1T0zZ {
+  display: block;
+  overflow: hidden;
+  width: 112px;
+  height: 149px;
+  border-radius: 9px;
+}
+.img_3td7X {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.24s ease;
+}
+.cover_3X0P7:hover .img_3td7X {
+  transform: scale(1.1);
+}
+.content_15XEu {
+  display: flex;
+  align-items: flex-start;
+  flex: 1;
+  min-width: 0;
+}
+.body_mbs8S {
+  overflow: visible;
+  clip-path: inset(0 0 0 -3px);
+  flex: 1;
+  min-width: 0;
+  padding: 3px 45px 3px 0;
+}
+.row-head_UeCEC {
+  display: flex;
+  align-items: center;
+  
+  margin-top: -4px;
+  margin-bottom: 15px;
+}
+.row-head_UeCEC > :first-child {
+  margin-right: 6px;
+}
+.name_2CWF8 {
+  overflow: hidden;
+  flex: 1;
+  min-width: 0;
+  font-size: 18px;
+  line-height: 24px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #000311;
+  transition: color 0.15s ease;
+}
+.name_2CWF8:hover {
+  color: #4e6ef2;
+}
+.meta_3qQ6O {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+.meta_3qQ6O > span {
+  font-size: 13px;
+  line-height: 13px;
+  color: #848691;
+}
+.desc___IB6 {
+  display: -webkit-box;
+  overflow: hidden;
+  max-width: 862px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 22px;
+  color: #848691;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.separator_2Kr6V {
+  align-self: stretch;
+  flex: none;
+  width: 1px;
+  margin: 3px 0;
+  background-color: #eee;
+}
+.count_3VGpU {
+  display: flex;
+  align-self: flex-start;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  width: 162px;
+  padding-top: 34px;
+}
+.count-num_2_JuY {
+  margin-bottom: 15px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 16px;
+  color: #848691;
+}
+.count-label_1sWFh {
+  font-size: 13px;
+  line-height: 13px;
+  color: #848691;
+}
+@keyframes viewExit_2esBv {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+@keyframes viewIntro_2zlTF {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .exiting_3fsyK,
+  .entering_1tDOc {
+    animation: none !important;
+  }
+}
+</style>
+<style data-vue-ssr-id="1344bf56:0">
+
+@font-face {
+  font-family: 'Baidu Number Plus';
+  src: url('https://feed-common.cdn.bcebos.com/hot/search/pcTrends/BaiduNumberPlus_Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-display: swap;
+}
+
+.badge_4vCLe {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  width: 23px;
+  height: 18px;
+  
+  padding-bottom: 2px;
+  font-family: 'Baidu Number Plus', 'DIN Alternate', var(--sans);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 18px;
+  
+  color: #848691;
+}
+.hot_1sVdF {
+  width: 22px;
+}
+
+.board_3VdIh {
+  padding-left: 3px;
+  color: #848691;
+}
+
+.category_mSJjD {
+  color: #848691;
+}
+.rank-1_VqmTj,
+.rank-2_7cf6Q,
+.rank-3_30qyd {
+  padding-left: 3px;
+  background-position: left center;
+  background-repeat: no-repeat;
+  background-size: 18px 18px;
+  
+  position: relative;
+  left: -3px;
+}
+
+.board_3VdIh.rank-1_VqmTj,
+.board_3VdIh.rank-2_7cf6Q,
+.board_3VdIh.rank-3_30qyd {
+  left: 0;
+}
+.rank-1_VqmTj {
+  color: #fd503e;
+  background-image: url(data:image/png;base64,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);
+}
+.rank-2_7cf6Q {
+  color: #ff6400;
+  background-image: url(data:image/png;base64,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);
+}
+.rank-3_30qyd {
+  color: #ff8200;
+  background-image: url(data:image/png;base64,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);
+}
+</style>
+<style data-vue-ssr-id="a4ba52a2:0">
+.footer_3JcSC {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: var(--home-footer-height);
+  padding-top: 1px;
+  color: #bbb;
+  font-size: 12px;
+  line-height: 35px;
+  background-color: rgba(255, 255, 255, 0.8);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(100%);
+  transition: opacity 0.24s ease, transform 0.24s ease;
+}
+.links_uUVkf {
+  display: flex;
+}
+.link_2vgQw {
+  margin-right: 20px;
+}
+.link_2vgQw:hover {
+  color: #222;
+}
+.copyright_1Q88x {
+  color: #bbb;
+}
+.visible_R_kR6 {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .footer_3JcSC {
+    transition: none;
+  }
+}
+</style>
+<style data-vue-ssr-id="e33bc0ce:0">
+.toolbar_2rerj {
+  position: fixed;
+  right: 24px;
+  bottom: 44px;
+  z-index: 150;
+}
+.panel_3JV7I {
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  width: 44px;
+  height: 75px;
+  padding: 18px 0;
+  border: 0.5px solid #dbdce0;
+  border-radius: 9px;
+  background-color: #fff;
+  transition: height 0.3s ease;
+}
+.expanded_5RyUA .panel_3JV7I {
+  height: 138px;
+}
+.item_gq00r {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 26px;
+  height: 39px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 13px;
+  line-height: 13px;
+  color: #333;
+  cursor: pointer;
+  transition: color 0.18s ease, opacity 0.3s ease;
+}
+.item_gq00r:hover,
+.item_gq00r:focus-visible {
+  color: #4e6ef2;
+}
+.item_gq00r:hover .tooltip_1JMlD,
+.item_gq00r:focus-visible .tooltip_1JMlD {
+  visibility: visible;
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 0s;
+}
+.top_2D9wq {
+  margin-bottom: 24px;
+  opacity: 0;
+  pointer-events: none;
+}
+.expanded_5RyUA .top_2D9wq {
+  opacity: 1;
+  pointer-events: auto;
+}
+.icon_2rP37 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  margin-bottom: 6px;
+}
+.icon_2rP37 > svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+}
+.text_1kb3K {
+  width: 26px;
+  white-space: nowrap;
+  text-align: center;
+}
+.tooltip_1JMlD {
+  position: fixed;
+  right: 68px;
+  bottom: 61.5px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  visibility: hidden;
+  opacity: 0;
+  filter: drop-shadow(0 6px 21px rgba(30, 31, 36, 0.2));
+  pointer-events: none;
+  transform: translateX(4px);
+  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0s linear 0.16s;
+}
+.tooltip-bubble_32nOC {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 12px;
+  background-color: #fff;
+  font-size: 13px;
+  line-height: 18px;
+  white-space: nowrap;
+  color: #333;
+}
+.tooltip-arrow_2Me7H {
+  width: 6px;
+  height: 12px;
+  background-color: #fff;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+</style>
+                <script data-image-error-capture="1">document.addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="IMG"&&t.hasAttribute("data-home-img")){t.setAttribute("data-load-failed","1");}},true);</script>
+            </head>
+            <body>
+                <div><div id="sanRoot" class="root_HSZDm"><!--s-data:{"data":{"cards":[{"component":"categoryRank","content":[{"appUrl":"https://baike.baidu.com/item/%E5%8A%9F%E5%A4%AB%E5%A5%B3%E8%B6%B3/68014512?fr=resou","desc":"周星驰！新作！来了！神级功夫碰撞足球，还是熟悉的喜剧配方，够飞，够癫，含笑量绕足球场好多圈。","hotChange":"","hotScore":"106438","img":"https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1785999451437964.jpg","index":0,"query":"功夫女足 电影","rawUrl":"https://baike.baidu.com/item/%E5%8A%9F%E5%A4%AB%E5%A5%B3%E8%B6%B3/68014512?fr=resou","show":["类型：喜剧","演员：张小斐、迪丽热巴、张艺兴"],"url":"https://baike.baidu.com/item/%E5%8A%9F%E5%A4%AB%E5%A5%B3%E8%B6%B3/68014512?fr=resou","word":"功夫女足","indexUrl":""},{"appUrl":"https://baike.baidu.com/item/%E6%AC%A2%E8%BF%8E%E6%9D%A5%E9%BE%99%E9%A4%90%E9%A6%86/60346034?fr=resou","desc":"徐福（沈腾 饰）为养家还债远赴中东中餐馆当厨师，在当地结识了大堂经理马俊生（蒋奇明 饰）。他们以地道中国风味广招八方来客，龙餐馆声名鹊起。","hotChange":"","hotScore":"99672","img":"https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1785999565569436.jpg","index":1,"query":"欢迎来龙餐馆 电影","rawUrl":"https://baike.baidu.com/item/%E6%AC%A2%E8%BF%8E%E6%9D%A5%E9%BE%99%E9%A4%90%E9%A6%86/60346034?fr=resou","show":["类型：剧情、战争","演员：沈腾、蒋奇明"],"url":"https://baike.baidu.com/item/%E6%AC%A2%E8%BF%8E%E6%9D%A5%E9%BE%99%E9%A4%90%E9%A6%86/60346034?fr=resou","word":"欢迎来龙餐馆","indexUrl":""},{"appUrl":"https://baike.baidu.com/item/%E8%9C%98%E8%9B%9B%E4%BE%A0%EF%BC%9A%E5%B4%AD%E6%96%B0%E4%B9%8B%E6%97%A5/65546058?fr=resou","desc":"彼得•帕克自愿让全世界遗忘自己，转眼已是四年。","hotChange":"","hotScore":"96849","img":"https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1785999835459727.jpg","index":2,"query":"蜘蛛侠：崭新之日 电影","rawUrl":"https://baike.baidu.com/item/%E8%9C%98%E8%9B%9B%E4%BE%A0%EF%BC%9A%E5%B4%AD%E6%96%B0%E4%B9%8B%E6%97%A5/65546058?fr=resou","show":["类型：动作、冒险","演员：汤姆·赫兰德、赞达亚·科尔曼、萨迪·辛克"],"url":"https://baike.baidu.com/item/%E8%9C%98%E8%9B%9B%E4%BE%A0%EF%BC%9A%E5%B4%AD%E6%96%B0%E4%B9%8B%E6%97%A5/65546058?fr=resou","word":"蜘蛛侠：崭新之日","indexUrl":""},{"appUrl":"https://baike.baidu.com/item/%E5%A5%A5%E5%BE%B7%E8%B5%9B/65243968?fr=resou","desc":"《奥德赛》讲述特洛伊战争后，伊萨卡国王奥德修斯率部归家，途中历经风暴、怪物与神祇考验，漂泊十年。","hotChange":"","hotScore":"85896","img":"https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000569810329.jpg","index":3,"query":"奥德赛 电影","rawUrl":"https://baike.baidu.com/item/%E5%A5%A5%E5%BE%B7%E8%B5%9B/65243968?fr=resou","show":["类型：动作、历史","演员：马特·达蒙、汤姆·赫兰德、安妮·海瑟薇、罗伯特·帕丁森、查理兹·塞隆"],"url":"https://baike.baidu.com/item/%E5%A5%A5%E5%BE%B7%E8%B5%9B/65243968?fr=resou","word":"奥德赛","indexUrl":""},{"appUrl":"https://baike.baidu.com/item/%E5%85%AB%E4%BB%99%EF%BC%81/67368926?fr=resou","desc":"2026年暑期档必看动画奇幻巨制，国民喜剧大片！","hotChange":"","hotScore":"61993","img":"https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000670507720.jpg","index":4,"query":"八仙！ 电影","rawUrl":"https://baike.baidu.com/item/%E5%85%AB%E4%BB%99%EF%BC%81/67368926?fr=resou","show":["类型：神话、喜剧","演员：李绍哲、陈浩"],"url":"https://baike.baidu.com/item/%E5%85%AB%E4%BB%99%EF%BC%81/67368926?fr=resou","word":"八仙！","indexUrl":""},{"appUrl":"https://baike.baidu.com/item/%E5%B9%B4%E4%BC%9A%E4%B8%8D%E8%83%BD%E5%81%9C2%EF%BC%81/67856694?fr=resou","desc":"两个倒霉蛋“刘马组合”在命运的安排下于“包子铺”相遇，命运扔来一张“无限流体验卡”：只要不成，时间倒带，重回原点。","hotChange":"","hotScore":"51463","img":"https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000764967754.jpg","index":5,"query":"年会不能停2！ 电影","rawUrl":"https://baike.baidu.com/item/%E5%B9%B4%E4%BC%9A%E4%B8%8D%E8%83%BD%E5%81%9C2%EF%BC%81/67856694?fr=resou","show":["类型：喜剧","演员：张若昀、白客、高叶"],"url":"https://baike.baidu.com/item/%E5%B9%B4%E4%BC%9A%E4%B8%8D%E8%83%BD%E5%81%9C2%EF%BC%81/67856694?fr=resou","word":"年会不能停2！","indexUrl":""},{"appUrl":"https://baike.baidu.com/item/%E9%80%83%E5%87%BA%E7%BB%9D%E5%91%BD%E8%A1%97/67540180?fr=resou","desc":"一场神秘事件，让橡树街从平静郊区穿越回史前时代，导致恐龙突然惊现人类小区，并开始大肆吃人！","hotChange":"","hotScore":"46178","img":"https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000873799372.jpg","index":6,"query":"逃出绝命街 电影","rawUrl":"https://baike.baidu.com/item/%E9%80%83%E5%87%BA%E7%BB%9D%E5%91%BD%E8%A1%97/67540180?fr=resou","show":["类型：惊悚、冒险","演员：安妮·海瑟薇、伊万·麦克格雷格"],"url":"https://baike.baidu.com/item/%E9%80%83%E5%87%BA%E7%BB%9D%E5%91%BD%E8%A1%97/67540180?fr=resou","word":"逃出绝命街","indexUrl":""},{"appUrl":"https://baike.baidu.com/item/%E5%A4%A7%E5%94%90%E5%A6%96%E6%8E%A2/65710506?fr=resou","desc":"喜剧探案合家欢，悬疑奇案欢乐多。2026年原创国产动画巨制！","hotChange":"","hotScore":"38783","img":"https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000988850896.jpg","index":7,"query":"大唐妖探 电影","rawUrl":"https://baike.baidu.com/item/%E5%A4%A7%E5%94%90%E5%A6%96%E6%8E%A2/65710506?fr=resou","show":["类型：动画、喜剧","演员：雷淞然、张呈"],"url":"https://baike.baidu.com/item/%E5%A4%A7%E5%94%90%E5%A6%96%E6%8E%A2/65710506?fr=resou","word":"大唐妖探","indexUrl":""},{"appUrl":"https://baike.baidu.com/item/%E5%8E%BB%E4%BD%A0%E7%9A%84%E5%B2%9B/62800745?fr=resou","desc":"都市女孩王结香被一只干纸鹤带入奇幻小岛，为逃离此地，她与化身为软萌兔子的失忆前男友殷显结伴踏上闯关冒险的旅途。","hotChange":"","hotScore":"29751","img":"https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786001045630669.jpg","index":8,"query":"去你的岛 电影","rawUrl":"https://baike.baidu.com/item/%E5%8E%BB%E4%BD%A0%E7%9A%84%E5%B2%9B/62800745?fr=resou","show":["类型：爱情、动画","演员：夏天、张福正"],"url":"https://baike.baidu.com/item/%E5%8E%BB%E4%BD%A0%E7%9A%84%E5%B2%9B/62800745?fr=resou","word":"去你的岛","indexUrl":""},{"appUrl":"https://baike.baidu.com/item/%E6%83%B3%E4%BD%A0%E4%BA%86/67968609?fr=resou","desc":"你见过最好的友情是什么样呢？高凡（章若楠饰）和汪美丽（金靖饰）她俩一定有发言权！","hotChange":"","hotScore":"25853","img":"https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786001115265769.jpg","index":9,"query":"想你了 电影","rawUrl":"https://baike.baidu.com/item/%E6%83%B3%E4%BD%A0%E4%BA%86/67968609?fr=resou","show":["类型：剧情、友情","演员：章若楠、金靖"],"url":"https://baike.baidu.com/item/%E6%83%B3%E4%BD%A0%E4%BA%86/67968609?fr=resou","word":"想你了","indexUrl":""}],"more":0,"moreAppUrl":"https://top.baidu.com/board?tab=movie&sa=fyb_movie","moreUrl":"https://top.baidu.com/board?tab=movie&sa=fyb_movie","text":"电影榜","topContent":[],"typeName":"movie"}],"curBoardName":"电影榜","logid":"1871195991","platform":"pc","rule":{"content":[{"type":"title","text":"一、榜单介绍"},{"type":"text","text":"百度热搜电影榜是百度推出的反映影片热门程度的榜单。榜单以数亿用户海量的真实数据为基础，通过专业的数据挖掘方法，计算各影片的热搜指数，综合反映影片在百度平台的热度。"},{"type":"title","text":"二、上榜规则"},{"type":"text","text":"上榜电影基于各电影在百度平台上的热度排序得出。"},{"type":"title","text":"三、更新规则"},{"type":"text","text":"百度热搜电影榜每日上午11：00更新，数据统计周期为前一日0:00-24:00。"},{"type":"title","text":"四、计分规则"},{"type":"text","text":"热搜指数根据用户在百度平台的行为，通过多维度算法计算得出，主要考量的因素有搜索指数、资讯指数、播放量。"},{"type":"text","text":"• 搜索指数：搜索指数以用户在百度的搜索量为数据基础，以关键词为统计对象，将各个关键词在百度平台搜索中的搜索频次加权求和、指数化处理后得出。"},{"type":"text","text":"• 资讯指数：资讯指数以百度智能分发和推荐内容数据为基础，将用户的阅读、评论、转发、点赞、不喜欢等行为的数量加权求和、指数化处理后得出。"},{"type":"text","text":"• 视频播放量：播放量是指该影片在百度平台中相关视频播放量的总和。"},{"type":"title","text":"五、反馈入口"},{"type":"text","text":"百度热搜旨在建立权威、全面、热门、时效的各类关键词排行榜，欢迎广大用户积极反馈，您的建议是我们改进产品的不竭动力。"},{"type":"text","text":"反馈邮箱 ext_baidu-top@baidu.com"}],"bgImg":"https://gips0.baidu.com/it/u=2248281710,2169737799&fm=3028&app=3028&f=PNG&fmt=auto&q=100&size=f1242_240"},"tabBoard":[{"index":0,"typeName":"homepage","text":"首页"},{"index":1,"typeName":"realtime","text":"热搜"},{"index":2,"typeName":"new_entertainment","text":"文娱"},{"index":3,"typeName":"livelihood","text":"民生"},{"index":4,"typeName":"finance","text":"财经"},{"index":5,"typeName":"sports","text":"体育"},{"index":6,"typeName":"internation_news","text":"国际"},{"index":7,"typeName":"novel","text":"小说"},{"index":8,"typeName":"movie","text":"电影"},{"index":9,"typeName":"teleplay","text":"电视剧"}],"tag":[{"typeName":"category","text":"类型","curIndex":0,"content":["全部类型"]}],"userInfo":{"isLogin":0,"displayName":"","portrait":""}},"view":"v-category","tab":"movie","config":{},"$style":{"root":"root_HSZDm","content":"content_3EskZ","skip-transition":"skip-transition_RDCbD","skipTransition":"skip-transition_RDCbD","entering":"entering_2m9Ee","resuming":"resuming_HzgPE","interrupting":"interrupting_n3wHJ","viewIntro":"viewIntro_bUR9a","exiting":"exiting_3e75H"},"status":"ready","intro":true,"entering":true,"resuming":false,"exiting":false,"interrupting":false,"skipTransition":false,"contentOpacity":1,"contentTab":"","lineReset":false,"contentClass":" entering_2m9Ee","viewState":"entering","viewKind":"content"}--> <header class="header_2vdoe intro_1RNgP" data-home-header="1" data-line-reset="0" data-scrolled="0" data-resizing="0" data-indicator-ready="0" style="transform:translateX(0px)"> <span class="line_21GZ6" data-home-line="1" style="transform:translateX(-50%) scaleX(1)"></span> <div class="inner_n0MYR" data-header-inner="1"> <div class="left_2vDb5"> <a class="logo_UY6jL" data-home-logo="1" href="?tab=homepage" data-home-nav="1"> <span class="logo-icon_12FOB" role="img" aria-label="百度热搜"></span> </a> <nav class="tabs_gKjjL" data-header-nav="1"> <a class="tab_3H95T" data-active="0" href="?tab=homepage" data-home-nav="1" data-tab-name="homepage">首页</a><a class="tab_3H95T" data-active="0" href="?tab=realtime" data-home-nav="1" data-tab-name="realtime">热搜</a><a class="tab_3H95T" data-active="0" href="?tab=new_entertainment" data-home-nav="1" data-tab-name="new_entertainment">文娱</a><a class="tab_3H95T" data-active="0" href="?tab=livelihood" data-home-nav="1" data-tab-name="livelihood">民生</a><a class="tab_3H95T" data-active="0" href="?tab=finance" data-home-nav="1" data-tab-name="finance">财经</a><a class="tab_3H95T" data-active="0" href="?tab=sports" data-home-nav="1" data-tab-name="sports">体育</a><a class="tab_3H95T" data-active="0" href="?tab=internation_news" data-home-nav="1" data-tab-name="internation_news">国际</a><a class="tab_3H95T" data-active="0" href="?tab=novel" data-home-nav="1" data-tab-name="novel">小说</a><a class="tab_3H95T active_2phNj" data-active="1" href="?tab=movie" data-home-nav="1" data-tab-name="movie">电影</a><a class="tab_3H95T" data-active="0" href="?tab=teleplay" data-home-nav="1" data-tab-name="teleplay">电视剧</a> <i class="indicator_3szWi still_1GyBk" data-home-indicator="1" data-indicator-pulse="idle" style="transform:translateX(0px)"><b></b></i> </nav> </div> <div class="right_2h7X_" data-home-right="1"> <a class="home_2rLIW" href="https://www.baidu.com/" target="_blank">百度首页</a> <a class="login_1Iq78" href="https://passport.baidu.com/v2/?login" target="_blank" data-login-loading="0">登录</a> </div> </div> </header> <div class="content_3EskZ entering_2m9Ee" data-home-content="1" data-view-tab="movie" data-view-kind="content" data-view-state="entering" style="opacity:calc(1)"> <main class="category_3WNd4"> <section class="rank_5MvxK" data-category-rank="1" data-category-rank-card="1"> <div class="head_JrCEc" data-category-rank-head="1"> <h1 class="title_3VuyS"> 电影榜 </h1> </div>  <div class="list-region_2-lwC"> <div class="undefined" data-category-rank-list="1" data-view-state="idle" aria-hidden="false"> <div class="row_Yup3s" data-category-rank-row="1" data-ubc-exposure="1"> <a class="cover_3X0P7" href="https://baike.baidu.com/item/%E5%8A%9F%E5%A4%AB%E5%A5%B3%E8%B6%B3/68014512?fr=resou" target="_blank" data-category-rank-cover="1"> <span class="cover-ph_1T0zZ" data-home-image-frame="1"> <img class="img_3td7X" src="https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1785999451437964.jpg" alt="true" loading="eager" data-home-img="true" data-fallback="0"> </span> </a> <a class="content_15XEu" href="https://baike.baidu.com/item/%E5%8A%9F%E5%A4%AB%E5%A5%B3%E8%B6%B3/68014512?fr=resou" target="_blank" data-category-rank-body="1"> <div class="body_mbs8S"> <div class="row-head_UeCEC"> <span class="badge_4vCLe category_mSJjD rank-1_VqmTj" data-rank-badge="1" data-rank="1">1</span> <span class="name_2CWF8" data-category-rank-title="1">功夫女足</span> </div> <div class="meta_3qQ6O" data-category-rank-meta="1"> <span>类型：喜剧</span><span>演员：张小斐、迪丽热巴、张艺兴</span> </div> <p class="desc___IB6"> 周星驰！新作！来了！神级功夫碰撞足球，还是熟悉的喜剧配方，够飞，够癫，含笑量绕足球场好多圈。 </p> </div> <i class="separator_2Kr6V"></i> <div class="count_3VGpU" data-category-rank-count="1"> <div class="count-num_2_JuY"> 10.64万 </div> <div class="count-label_1sWFh"> 热搜指数 </div> </div> </a> </div><div class="row_Yup3s" data-category-rank-row="1" data-ubc-exposure="1"> <a class="cover_3X0P7" href="https://baike.baidu.com/item/%E6%AC%A2%E8%BF%8E%E6%9D%A5%E9%BE%99%E9%A4%90%E9%A6%86/60346034?fr=resou" target="_blank" data-category-rank-cover="1"> <span class="cover-ph_1T0zZ" data-home-image-frame="1"> <img class="img_3td7X" src="https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1785999565569436.jpg" alt="true" loading="eager" data-home-img="true" data-fallback="0"> </span> </a> <a class="content_15XEu" href="https://baike.baidu.com/item/%E6%AC%A2%E8%BF%8E%E6%9D%A5%E9%BE%99%E9%A4%90%E9%A6%86/60346034?fr=resou" target="_blank" data-category-rank-body="1"> <div class="body_mbs8S"> <div class="row-head_UeCEC"> <span class="badge_4vCLe category_mSJjD rank-2_7cf6Q" data-rank-badge="1" data-rank="2">2</span> <span class="name_2CWF8" data-category-rank-title="1">欢迎来龙餐馆</span> </div> <div class="meta_3qQ6O" data-category-rank-meta="1"> <span>类型：剧情、战争</span><span>演员：沈腾、蒋奇明</span> </div> <p class="desc___IB6"> 徐福（沈腾 饰）为养家还债远赴中东中餐馆当厨师，在当地结识了大堂经理马俊生（蒋奇明 饰）。他们以地道中国风味广招八方来客，龙餐馆声名鹊起。 </p> </div> <i class="separator_2Kr6V"></i> <div class="count_3VGpU" data-category-rank-count="1"> <div class="count-num_2_JuY"> 9.97万 </div> <div class="count-label_1sWFh"> 热搜指数 </div> </div> </a> </div><div class="row_Yup3s" data-category-rank-row="1" data-ubc-exposure="1"> <a class="cover_3X0P7" href="https://baike.baidu.com/item/%E8%9C%98%E8%9B%9B%E4%BE%A0%EF%BC%9A%E5%B4%AD%E6%96%B0%E4%B9%8B%E6%97%A5/65546058?fr=resou" target="_blank" data-category-rank-cover="1"> <span class="cover-ph_1T0zZ" data-home-image-frame="1"> <img class="img_3td7X" src="https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1785999835459727.jpg" alt="true" loading="eager" data-home-img="true" data-fallback="0"> </span> </a> <a class="content_15XEu" href="https://baike.baidu.com/item/%E8%9C%98%E8%9B%9B%E4%BE%A0%EF%BC%9A%E5%B4%AD%E6%96%B0%E4%B9%8B%E6%97%A5/65546058?fr=resou" target="_blank" data-category-rank-body="1"> <div class="body_mbs8S"> <div class="row-head_UeCEC"> <span class="badge_4vCLe category_mSJjD rank-3_30qyd" data-rank-badge="1" data-rank="3">3</span> <span class="name_2CWF8" data-category-rank-title="1">蜘蛛侠：崭新之日</span> </div> <div class="meta_3qQ6O" data-category-rank-meta="1"> <span>类型：动作、冒险</span><span>演员：汤姆·赫兰德、赞达亚·科尔曼、萨迪·辛克</span> </div> <p class="desc___IB6"> 彼得•帕克自愿让全世界遗忘自己，转眼已是四年。 </p> </div> <i class="separator_2Kr6V"></i> <div class="count_3VGpU" data-category-rank-count="1"> <div class="count-num_2_JuY"> 9.68万 </div> <div class="count-label_1sWFh"> 热搜指数 </div> </div> </a> </div><div class="row_Yup3s" data-category-rank-row="1" data-ubc-exposure="1"> <a class="cover_3X0P7" href="https://baike.baidu.com/item/%E5%A5%A5%E5%BE%B7%E8%B5%9B/65243968?fr=resou" target="_blank" data-category-rank-cover="1"> <span class="cover-ph_1T0zZ" data-home-image-frame="1"> <img class="img_3td7X" src="https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000569810329.jpg" alt="true" loading="lazy" data-home-img="true" data-fallback="0"> </span> </a> <a class="content_15XEu" href="https://baike.baidu.com/item/%E5%A5%A5%E5%BE%B7%E8%B5%9B/65243968?fr=resou" target="_blank" data-category-rank-body="1"> <div class="body_mbs8S"> <div class="row-head_UeCEC"> <span class="badge_4vCLe category_mSJjD " data-rank-badge="1" data-rank="4">4</span> <span class="name_2CWF8" data-category-rank-title="1">奥德赛</span> </div> <div class="meta_3qQ6O" data-category-rank-meta="1"> <span>类型：动作、历史</span><span>演员：马特·达蒙、汤姆·赫兰德、安妮·海瑟薇、罗伯特·帕丁森、查理兹·塞隆</span> </div> <p class="desc___IB6"> 《奥德赛》讲述特洛伊战争后，伊萨卡国王奥德修斯率部归家，途中历经风暴、怪物与神祇考验，漂泊十年。 </p> </div> <i class="separator_2Kr6V"></i> <div class="count_3VGpU" data-category-rank-count="1"> <div class="count-num_2_JuY"> 8.59万 </div> <div class="count-label_1sWFh"> 热搜指数 </div> </div> </a> </div><div class="row_Yup3s" data-category-rank-row="1" data-ubc-exposure="1"> <a class="cover_3X0P7" href="https://baike.baidu.com/item/%E5%85%AB%E4%BB%99%EF%BC%81/67368926?fr=resou" target="_blank" data-category-rank-cover="1"> <span class="cover-ph_1T0zZ" data-home-image-frame="1"> <img class="img_3td7X" src="https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000670507720.jpg" alt="true" loading="lazy" data-home-img="true" data-fallback="0"> </span> </a> <a class="content_15XEu" href="https://baike.baidu.com/item/%E5%85%AB%E4%BB%99%EF%BC%81/67368926?fr=resou" target="_blank" data-category-rank-body="1"> <div class="body_mbs8S"> <div class="row-head_UeCEC"> <span class="badge_4vCLe category_mSJjD " data-rank-badge="1" data-rank="5">5</span> <span class="name_2CWF8" data-category-rank-title="1">八仙！</span> </div> <div class="meta_3qQ6O" data-category-rank-meta="1"> <span>类型：神话、喜剧</span><span>演员：李绍哲、陈浩</span> </div> <p class="desc___IB6"> 2026年暑期档必看动画奇幻巨制，国民喜剧大片！ </p> </div> <i class="separator_2Kr6V"></i> <div class="count_3VGpU" data-category-rank-count="1"> <div class="count-num_2_JuY"> 6.20万 </div> <div class="count-label_1sWFh"> 热搜指数 </div> </div> </a> </div><div class="row_Yup3s" data-category-rank-row="1" data-ubc-exposure="1"> <a class="cover_3X0P7" href="https://baike.baidu.com/item/%E5%B9%B4%E4%BC%9A%E4%B8%8D%E8%83%BD%E5%81%9C2%EF%BC%81/67856694?fr=resou" target="_blank" data-category-rank-cover="1"> <span class="cover-ph_1T0zZ" data-home-image-frame="1"> <img class="img_3td7X" src="https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000764967754.jpg" alt="true" loading="lazy" data-home-img="true" data-fallback="0"> </span> </a> <a class="content_15XEu" href="https://baike.baidu.com/item/%E5%B9%B4%E4%BC%9A%E4%B8%8D%E8%83%BD%E5%81%9C2%EF%BC%81/67856694?fr=resou" target="_blank" data-category-rank-body="1"> <div class="body_mbs8S"> <div class="row-head_UeCEC"> <span class="badge_4vCLe category_mSJjD " data-rank-badge="1" data-rank="6">6</span> <span class="name_2CWF8" data-category-rank-title="1">年会不能停2！</span> </div> <div class="meta_3qQ6O" data-category-rank-meta="1"> <span>类型：喜剧</span><span>演员：张若昀、白客、高叶</span> </div> <p class="desc___IB6"> 两个倒霉蛋“刘马组合”在命运的安排下于“包子铺”相遇，命运扔来一张“无限流体验卡”：只要不成，时间倒带，重回原点。 </p> </div> <i class="separator_2Kr6V"></i> <div class="count_3VGpU" data-category-rank-count="1"> <div class="count-num_2_JuY"> 5.15万 </div> <div class="count-label_1sWFh"> 热搜指数 </div> </div> </a> </div><div class="row_Yup3s" data-category-rank-row="1" data-ubc-exposure="1"> <a class="cover_3X0P7" href="https://baike.baidu.com/item/%E9%80%83%E5%87%BA%E7%BB%9D%E5%91%BD%E8%A1%97/67540180?fr=resou" target="_blank" data-category-rank-cover="1"> <span class="cover-ph_1T0zZ" data-home-image-frame="1"> <img class="img_3td7X" src="https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000873799372.jpg" alt="true" loading="lazy" data-home-img="true" data-fallback="0"> </span> </a> <a class="content_15XEu" href="https://baike.baidu.com/item/%E9%80%83%E5%87%BA%E7%BB%9D%E5%91%BD%E8%A1%97/67540180?fr=resou" target="_blank" data-category-rank-body="1"> <div class="body_mbs8S"> <div class="row-head_UeCEC"> <span class="badge_4vCLe category_mSJjD " data-rank-badge="1" data-rank="7">7</span> <span class="name_2CWF8" data-category-rank-title="1">逃出绝命街</span> </div> <div class="meta_3qQ6O" data-category-rank-meta="1"> <span>类型：惊悚、冒险</span><span>演员：安妮·海瑟薇、伊万·麦克格雷格</span> </div> <p class="desc___IB6"> 一场神秘事件，让橡树街从平静郊区穿越回史前时代，导致恐龙突然惊现人类小区，并开始大肆吃人！ </p> </div> <i class="separator_2Kr6V"></i> <div class="count_3VGpU" data-category-rank-count="1"> <div class="count-num_2_JuY"> 4.62万 </div> <div class="count-label_1sWFh"> 热搜指数 </div> </div> </a> </div><div class="row_Yup3s" data-category-rank-row="1" data-ubc-exposure="1"> <a class="cover_3X0P7" href="https://baike.baidu.com/item/%E5%A4%A7%E5%94%90%E5%A6%96%E6%8E%A2/65710506?fr=resou" target="_blank" data-category-rank-cover="1"> <span class="cover-ph_1T0zZ" data-home-image-frame="1"> <img class="img_3td7X" src="https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000988850896.jpg" alt="true" loading="lazy" data-home-img="true" data-fallback="0"> </span> </a> <a class="content_15XEu" href="https://baike.baidu.com/item/%E5%A4%A7%E5%94%90%E5%A6%96%E6%8E%A2/65710506?fr=resou" target="_blank" data-category-rank-body="1"> <div class="body_mbs8S"> <div class="row-head_UeCEC"> <span class="badge_4vCLe category_mSJjD " data-rank-badge="1" data-rank="8">8</span> <span class="name_2CWF8" data-category-rank-title="1">大唐妖探</span> </div> <div class="meta_3qQ6O" data-category-rank-meta="1"> <span>类型：动画、喜剧</span><span>演员：雷淞然、张呈</span> </div> <p class="desc___IB6"> 喜剧探案合家欢，悬疑奇案欢乐多。2026年原创国产动画巨制！ </p> </div> <i class="separator_2Kr6V"></i> <div class="count_3VGpU" data-category-rank-count="1"> <div class="count-num_2_JuY"> 3.88万 </div> <div class="count-label_1sWFh"> 热搜指数 </div> </div> </a> </div><div class="row_Yup3s" data-category-rank-row="1" data-ubc-exposure="1"> <a class="cover_3X0P7" href="https://baike.baidu.com/item/%E5%8E%BB%E4%BD%A0%E7%9A%84%E5%B2%9B/62800745?fr=resou" target="_blank" data-category-rank-cover="1"> <span class="cover-ph_1T0zZ" data-home-image-frame="1"> <img class="img_3td7X" src="https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786001045630669.jpg" alt="true" loading="lazy" data-home-img="true" data-fallback="0"> </span> </a> <a class="content_15XEu" href="https://baike.baidu.com/item/%E5%8E%BB%E4%BD%A0%E7%9A%84%E5%B2%9B/62800745?fr=resou" target="_blank" data-category-rank-body="1"> <div class="body_mbs8S"> <div class="row-head_UeCEC"> <span class="badge_4vCLe category_mSJjD " data-rank-badge="1" data-rank="9">9</span> <span class="name_2CWF8" data-category-rank-title="1">去你的岛</span> </div> <div class="meta_3qQ6O" data-category-rank-meta="1"> <span>类型：爱情、动画</span><span>演员：夏天、张福正</span> </div> <p class="desc___IB6"> 都市女孩王结香被一只干纸鹤带入奇幻小岛，为逃离此地，她与化身为软萌兔子的失忆前男友殷显结伴踏上闯关冒险的旅途。 </p> </div> <i class="separator_2Kr6V"></i> <div class="count_3VGpU" data-category-rank-count="1"> <div class="count-num_2_JuY"> 2.98万 </div> <div class="count-label_1sWFh"> 热搜指数 </div> </div> </a> </div><div class="row_Yup3s" data-category-rank-row="1" data-ubc-exposure="1"> <a class="cover_3X0P7" href="https://baike.baidu.com/item/%E6%83%B3%E4%BD%A0%E4%BA%86/67968609?fr=resou" target="_blank" data-category-rank-cover="1"> <span class="cover-ph_1T0zZ" data-home-image-frame="1"> <img class="img_3td7X" src="https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786001115265769.jpg" alt="true" loading="lazy" data-home-img="true" data-fallback="0"> </span> </a> <a class="content_15XEu" href="https://baike.baidu.com/item/%E6%83%B3%E4%BD%A0%E4%BA%86/67968609?fr=resou" target="_blank" data-category-rank-body="1"> <div class="body_mbs8S"> <div class="row-head_UeCEC"> <span class="badge_4vCLe category_mSJjD " data-rank-badge="1" data-rank="10">10</span> <span class="name_2CWF8" data-category-rank-title="1">想你了</span> </div> <div class="meta_3qQ6O" data-category-rank-meta="1"> <span>类型：剧情、友情</span><span>演员：章若楠、金靖</span> </div> <p class="desc___IB6"> 你见过最好的友情是什么样呢？高凡（章若楠饰）和汪美丽（金靖饰）她俩一定有发言权！ </p> </div> <i class="separator_2Kr6V"></i> <div class="count_3VGpU" data-category-rank-count="1"> <div class="count-num_2_JuY"> 2.59万 </div> <div class="count-label_1sWFh"> 热搜指数 </div> </div> </a> </div> </div>  </div> </section> </main> </div> <footer class="footer_3JcSC" data-home-footer="1" data-footer-visible="0"> <nav class="links_uUVkf" aria-label="百度产品信息"> <a class="link_2vgQw" href="//www.baidu.com/cache/setindex/index.html" target="_blank" rel="noopener noreferrer">设为首页</a><a class="link_2vgQw" href="//home.baidu.com" target="_blank" rel="noopener noreferrer">关于百度</a><a class="link_2vgQw" href="http://ir.baidu.com" target="_blank" rel="noopener noreferrer">About Baidu</a><a class="link_2vgQw" href="//www.baidu.com/duty" target="_blank" rel="noopener noreferrer">使用百度前必读</a><a class="link_2vgQw" href="//help.baidu.com/newadd?prod_id=1&amp;category=4" target="_blank" rel="noopener noreferrer">意见反馈</a><a class="link_2vgQw" href="https://help.baidu.com/question?prod_id=1" target="_blank" rel="noopener noreferrer">帮助中心</a><a class="link_2vgQw" href="//e.baidu.com/lp/hot/?refer=1297" target="_blank" rel="noopener noreferrer">企业推广</a> </nav> <span class="copyright_1Q88x">&copy;2021 Baidu</span> </footer> <div class="toolbar_2rerj" data-home-toolbar="1"> <div class="panel_3JV7I"> <button class="item_gq00r top_2D9wq" type="button" title="顶部" data-home-top="1"> <span class="icon_2rP37"> <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"> <path d="M5 4.6h10"></path> <path d="M10 16.2V8"></path> <path d="M6 11.2l4-4 4 4"></path> </svg> </span> <span class="text_1kb3K">顶部</span> </button> <a class="item_gq00r" href="?tab=movie&page=rule" aria-label="关于" aria-describedby="home-side-toolbar-rule-tooltip" data-home-nav="1" data-home-about="1"> <span class="icon_2rP37"> <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"> <circle cx="10" cy="10" r="8.2"></circle> <path d="M7.7 7.7a2.3 2.3 0 1 1 3.15 2.15c-.95.42-1.35.95-1.35 1.8v.25" stroke-linecap="round"></path> <circle cx="9.5" cy="14.4" r=".95" fill="currentColor" stroke="none"></circle> </svg> </span> <span class="text_1kb3K">关于</span> <span id="home-side-toolbar-rule-tooltip" class="tooltip_1JMlD" role="tooltip" data-home-rule-tooltip="1"> <span class="tooltip-bubble_32nOC" data-home-rule-tooltip-bubble="1">查看榜单规则</span> <span class="tooltip-arrow_2Me7H" data-home-rule-tooltip-arrow="1"></span> </span> </a> </div> </div> </div></div>
+                
+                <script data-ubc-sdk="polyfill" src="https://efe-h2.cdn.bcebos.com/cliresource/@baidu/ubc-report-sdk/3.3.3/ubc-report-sdk.iife.polyfill.min.js"></script>
+                <script src="//fyb-pc-static.cdn.bcebos.com/static/home-vendor_69db23c.js" crossorigin="anonymous"></script>
+<script src="//fyb-pc-static.cdn.bcebos.com/static/home-parser_f9331be.js" crossorigin="anonymous"></script>
+<script src="//fyb-pc-static.cdn.bcebos.com/static/home-index-content_e3bf0d2.js" crossorigin="anonymous"></script>
+<script src="//fyb-pc-static.cdn.bcebos.com/static/home-secondary-content_d5cc824.js" crossorigin="anonymous"></script>
+<script src="//fyb-pc-static.cdn.bcebos.com/static/home-core_949d5f3.js" crossorigin="anonymous"></script>
+<script src="//fyb-pc-static.cdn.bcebos.com/static/home_4f50d83.js" crossorigin="anonymous"></script>
+            </body>
+        </html>

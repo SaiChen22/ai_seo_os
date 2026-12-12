@@ -1,0 +1,13 @@
+{
+  "tasks": {
+    "strategy": "recorded"
+  },
+  "models": {
+    "recorded": {
+      "adapter": "replay",
+      "model": "recorded-auto",
+      "record": "../fixtures/film-response.json"
+    }
+  },
+  "snapshot": "film-20261212T213126Z"
+}

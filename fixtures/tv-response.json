@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-12T21:33:12.600086+00:00",
+  "adapter": "copilot",
+  "model": "auto",
+  "request_hash": "c101d7ea58e8030ef6832b0a87c465528d2f34d1b442ae3de1ae59db11b73581",
+  "template_hash": "713ec56453236462a30e264d96464d1fe09444165c38eda0c9022cd42e967103",
+  "response": {
+    "options": [
+      {
+        "evidence": [
+          "B2",
+          "B9"
+        ],
+        "query": "中国大陆手机端无剧透比较《非份之罪》和《悬案》的题材标签",
+        "intent": "compare",
+        "format": "directory",
+        "reason": "对照剧情、悬疑与罪案、刑侦标签，帮助按题材选择。",
+        "obstacle": "标签不能说明叙事风格或个人是否喜欢。",
+        "risk": "review"
+      },
+      {
+        "evidence": [
+          "B4",
+          "B6",
+          "B8"
+        ],
+        "query": "中国大陆移动端古装剧题材目录：浏览《百花杀》《御廷谣》《雀骨》",
+        "intent": "navigate",
+        "format": "directory",
+        "reason": "按古装标签汇集条目，便于继续浏览。",
+        "obstacle": "标签不能说明各剧的具体故事内容。",
+        "risk": "review"
+      },
+      {
+        "evidence": [
+          "B2",
+          "B3",
+          "B6"
+        ],
+        "query": "中国大陆移动端无剧透选剧指南：如何看剧情、悬疑、爱情标签",
+        "intent": "learn",
+        "format": "guide",
+        "reason": "结合公开标签说明如何初步筛选题材。",
+        "obstacle": "标签不能替代个人偏好或完整内容介绍。",
+        "risk": "review"
+      }
+    ]
+  },
+  "source": "artifacts/runs/live-tv-2/model.json",
+  "source_sha256": "70122ac5c09533b9eb4930a81e444367d12ea1dd937f495423f33d251f1d4bc3"
+}
