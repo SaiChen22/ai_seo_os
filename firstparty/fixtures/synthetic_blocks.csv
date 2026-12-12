@@ -1,0 +1,4 @@
+block,unit,arm,days_per_period,before,after,metric,coverage
+demo,alpha,A,7,300,480,screened_organic_sessions,complete
+demo,beta,R,7,300,460,screened_organic_sessions,complete
+demo,gamma,D,7,300,420,screened_organic_sessions,complete

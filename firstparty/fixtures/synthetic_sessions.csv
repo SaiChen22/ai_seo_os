@@ -1,0 +1,9 @@
+date,host,landing,referrer,medium,bot_status,count
+2026-12-10,example.cn,/,https://m.baidu.com/,,unknown,60
+2026-12-10,example.cn,/article/,https://m.baidu.com/,organic,screened_non_bot,30
+2026-12-10,example.cn,/,https://www.baidu.com/,cpc,screened_non_bot,10
+2026-12-10,example.cn,/article/,,organic,unknown,20
+2026-12-10,example.cn,/,https://m.baidu.com/,organic,verified_bot,4
+2026-12-10,example.cn,/,https://m.baidu.com/,organic,declared_bot,2
+2026-12-10,example.cn,/,,direct,screened_non_bot,8
+2026-12-10,example.cn,/,,,unknown,6

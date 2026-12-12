@@ -1,0 +1,12 @@
+{
+  "provider":"assistant-authored frozen proposal v1, synthetic exercise",
+  "intent":"Select one rectangular carton using inner dimensions and the packed size including padding. Only right-angle rotation is in scope.",
+  "proposals":[
+    {"evidence":"a","need":"fit","reason":"A search snippet cannot know the packed dimensions or all orientations.","counter":"The shopper may already know a standard size.","falsifier":"The portfolio gains no retained sessions despite extra entries to the checker."},
+    {"evidence":"b","need":"reference","reason":"A short, authoritative dimension list would resolve the event question.","counter":"The deadline may pass before discovery.","falsifier":"No exposure while the event is active."},
+    {"evidence":"c","need":"fit","reason":"Typed lengths and a rotation check can avoid trial packing.","counter":"One standard carton may cover most keyboards.","falsifier":"Gains are offset by reduced traffic elsewhere in the portfolio."},
+    {"evidence":"d","need":"fit","reason":"A set of books has a variable packed height and width.","counter":"Users may just prefer a quick table.","falsifier":"The fit checker has no portfolio advantage in late sessions."},
+    {"evidence":"e","need":"minimum","reason":"Fit alone cannot select the smallest qualifying carton by volume.","counter":"External shipping limits may dominate volume.","falsifier":"The selector yields no extra screened portfolio sessions versus delay."},
+    {"evidence":"f","need":"minimum","reason":"Different padding changes both fit and minimum volume.","counter":"Local stores may stock a single size.","falsifier":"No retained lift over the delayed comparison."}
+  ]
+}

@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.private/
+
+.venv/
+.uv-cache/
+.copilot-runtime/
+
+# Credentials, owner data and local environments
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.log
+*.sqlite*
+*.db
+*cookie*
+*credentials*
+*.local.*
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Preserve original and current research paths on branch changes.
+evidence/
+runs/
+artifacts/
+**/field/owner/*.json
+**/field/*.json
+**/field/domains.csv
