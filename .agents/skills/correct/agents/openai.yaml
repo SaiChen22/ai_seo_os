@@ -1,0 +1,5 @@
+interface:
+  display_name: "Correct"
+  short_description: "Prevent repeated mistakes with structural checks"
+policy:
+  allow_implicit_invocation: false
