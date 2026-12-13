@@ -1,11 +1,7 @@
-# Product vision
+# AI SEO OS
 
-SEO OS should continuously discover, test and improve ways to help searchers complete real tasks. Start in mainland China with mobile Baidu as an initial observation context. The system may start without a site or existing infrastructure.
+Build an AI-native autonomous SEO system that maximizes the volume, speed and persistence of incremental genuine organic search traffic within a given budget and time horizon.
 
-**Objective** — maximize cumulative incremental genuine organic search sessions across the entire authorized portfolio within a fixed budget, time horizon and resource envelope. Earlier gains count for more days. Track whether gains persist through a predefined late window.
+Judge gains across the whole portfolio. Transfers between sites, automated visits and changes in visibility alone do not establish growth. Start with mobile Baidu search in mainland China and keep the system applicable across domains.
 
-Count the first external unpaid search landing of a screened human session once across hosts. Exclude paid, bot, internal, direct and unresolved traffic. Keep missing coverage unknown. Count losses on substitute sites against gains. Estimate the effect relative to deferred action and separately compare the AI policy to a credible rule at equal resources. Report uncertainty, days to first supported gain, sustained daily lift and resources used.
-
-Visits are distinct from unique people. IP, UV, PV, crawls, indexing, rankings, impressions, site count and page count are diagnostics. Conversions, orders, profit and leads are outside scope.
-
-Long term, compare strategies on fresh cohorts and upgrade decision quality under human control. Every strategy must deliver legitimate user value within source rights and engine rules. No fabricated traffic, deceptive substitution or forced routing.
+Two long-term aims guide exploration. The **Traffic Growth Flywheel** uses observed outcomes to improve traffic decisions. The **Intelligence Evolution Flywheel** tests whether changes to the system improve its future decisions. Their implementation remains open.

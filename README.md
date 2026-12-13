@@ -1,27 +1,20 @@
-# SEO OS
+# AI SEO OS
 
-Local decision and preview application. Start with the [vision](docs/VISION.md), [current handoff](docs/STATUS.md), [backlog](docs/BACKLOG.md) and [architecture](docs/ARCHITECTURE.md). See the [roadmap](docs/ROADMAP.md) for milestone gates and [migration record](docs/adr/0004-repository.md) for layout and recovery.
+An AI-native autonomous SEO system in early exploration. The [vision](docs/VISION.md) is defined. Product architecture, technology choices and development order remain open. There is no runnable SEO application.
 
-## Quick start
+- [Status](docs/STATUS.md) · [Architecture](docs/ARCHITECTURE.md) · [Open directions](docs/ROADMAP.md) · [Backlog](docs/BACKLOG.md)
+- [Historical research](research/README.md) provides reference material. Some checks require private local evidence.
+- [Copilot SDK check](scripts/copilot_smoke.py) isolates a previously demonstrated integration. It has no SEO inputs. Its default invocation starts no client. Live use requires separate authorization, an existing runtime and an eligible signed-in account.
+- [Project skills](.agents/README.md) are optional development tools.
 
-Run from the checkout root with CPython 3.14 and uv. The tested versions were Python 3.14.6, uv 0.12.19 and Node 24.18.0. Node is only needed for the JavaScript checks. Installation needs a populated cache or access to the Python package index. No SDK runtime, account, application secrets or private research archive is required for replay.
+## Offline checks
 
-```sh
-UV_CACHE_DIR="$PWD/.uv-cache" uv sync --locked
-.venv/bin/python -m seo_os --help
-.venv/bin/python -m seo_os --direction '中国大陆移动端电视剧题材选择与无剧透比较' --hours 6 --days 14 --out artifacts/runs/check-tv
-.venv/bin/python -m seo_os --direction '中国大陆手机端电影题材筛选与无剧透选片' --registry configs/film-replay.json --hours 6 --days 14 --out artifacts/runs/check-film
-```
-
-Use a fresh output name each time. Expect `preview only`, with a comparison for TV and a guide for film. Inspect `decision.json`, `audit.json`, `preview/index.html` and `manifest.json` in each new run. Previews are deliberately unsuitable for deployment. The [runbook](docs/RUNBOOK.md) covers optional providers, data and permissions.
-
-## Regression checks
+With Python 3.14, uv and a populated local dependency cache, run from the repository root.
 
 ```sh
+UV_CACHE_DIR="$PWD/.uv-cache" uv sync --locked --offline
+.venv/bin/python scripts/copilot_smoke.py
 .venv/bin/python -m unittest discover
-cat experiments/greenfield/packing.js experiments/greenfield/tests/packing.js | node
-.venv/bin/python -m experiments.greenfield.run --out artifacts/greenfield/check
-.venv/bin/python -m experiments.greenfield.stress
 ```
 
-All commands above use recorded or synthetic inputs after setup. Seven historical checks require local archives and skip in a source-only checkout. On the original authorized workstation also run `.venv/bin/python -m scripts.check_archive`. See [research](research/README.md) and [simulation](experiments/greenfield/README.md) for provenance. Keep the checkout private.
+The Python environment supports verification only. Research tests can also run independently with `python3 -m unittest discover -s research -t .`.

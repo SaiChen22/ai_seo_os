@@ -1,10 +1,7 @@
-# Session handoff · 2026-12-12
+# Session handoff
 
-- ENG-03 complete on `chore/eng-03-project-skills`. [Project skills](../.agents/README.md) are pinned at local commit `f182126`. No global changes or push. No skills were invoked to perform their advertised workflows.
-- Milestone 2.5 remains the application baseline. Phase 3 is paused. The pre-existing working tree has unrelated deletions of application files, tests, configuration and ADRs, and edits to architecture, roadmap and backlog. Preserve those working changes. The skills commit and the documentation update exclude them.
-- Offline checks verified 14 unique skills, their metadata, invocation policies and local links. A clean source export with the reviewed skills passed 54 Python tests with seven private checks skipped, 436 solver checks, both historical preview replays and synthetic simulation and stress runs. The separate local archive check matched five outputs. The modified working tree was not used for application regression.
-- No active task. Resume OBS-01 only after explicit Phase 3 resumption. Actual demand, entry attribution and incremental traffic are still unverified. Spend and publication require approval.
+Repository reset completed on `refactor/repository-reset` (ENG-04). The local recovery tag `before-repository-reset` points to `9047812`. The independent SDK check is in `79a0f9f` and the application cleanup in `cf08f5d`. Git covers tracked files only.
 
-## Reproduce
+The official Copilot SDK previously returned real model responses. This reset used offline mocks only. All 26 research checks and three SDK checks passed locally. Five historical outputs reproduced byte for byte. These checks establish no traffic gain.
 
-Run `ruby .agents/check.rb` at the repository root. For application checks, unpack `git archive HEAD` to a fresh directory and follow the [quick start and regression checks](../README.md) there with a populated offline environment. Never add private archive files to a source export. Run `.venv/bin/python -m scripts.check_archive` only on the authorized workstation.
+No active implementation. Await the owner's discussion of the product and technical architecture. No development sequence has been selected.
