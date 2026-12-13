@@ -57,10 +57,10 @@ The [51.LA follow-up](../field/FOLLOWUP.md) now supplies aggregate session label
 
 The [additional local-only classification](../field/owner/summary.json) closed part of step 4. The [seo2 route sample](../field/owner/seo2-routes-20261212T193658Z.json) lacks referrer fields. The [seo3 shared log](../field/owner/seo3-20261212T193215Z.json) carries referrer hints without reliable host/session attribution. The owner log classifier uses a simple list of agent strings, request types and campaign markers. Remaining records are unverified. Requests without referrers stay separate from confirmed direct sessions. Keep both samples separate from analytics.
 
-For evaluation, assign independent groups to AI (A), rule (R) or deferred (D) before acting. Enter one row per assigned unit with screened, deduplicated first-entry counts for two complete equal windows. Include all eligible sibling hosts, failures and waits. Keep missing days unknown. The [offline calculator](../../seo_os/lift.py) rejects incomplete blocks and incompatible counts. It reports changes relative to each concurrent comparator. It cannot validate causal assumptions or uncertainty. Use the [trial procedure](../docs/VALIDATION_PLAN.md) before making an efficacy claim.
+For evaluation, assign independent groups to AI (A), rule (R) or deferred (D) before acting. Enter one row per assigned unit with screened, deduplicated first-entry counts for two complete equal windows. Include all eligible sibling hosts, failures and waits. Keep missing days unknown. The [offline calculator](lift.py) rejects incomplete blocks and incompatible counts. It reports changes relative to each concurrent comparator. It cannot validate causal assumptions or uncertainty. Use the [trial procedure](../docs/VALIDATION_PLAN.md) before making an efficacy claim.
 
 ```sh
-.venv/bin/python -m seo_os.lift research/firstparty/fixtures/synthetic_blocks.csv
+.venv/bin/python -m research.firstparty.lift research/firstparty/fixtures/synthetic_blocks.csv
 ```
 
 The example is synthetic. It should produce A−D of 60, R−D of 40 and A−R of 20 sessions over seven days. The actual values are unknown.

@@ -1,7 +1,7 @@
 import unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-from seo_os.lift import estimate
+from ..lift import estimate
 
 class ContrastTests(unittest.TestCase):
     data=(ROOT/'fixtures/synthetic_blocks.csv').read_bytes()

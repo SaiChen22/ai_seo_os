@@ -1,5 +1,7 @@
 # Validation plan | Earn each step of autonomy
 
+> Historical study only. These proposals have no current authority.
+
 **Phase 1 update · Gate 1 partially exercised, Gates 2–5 unrun.** [Live evidence](../field/REPORT.md) lacks a reconciled session baseline. The [archived recount](DISCOVERY.md) rejects an invalid coverage rule. A small enumeration below checks an inference limit. Neither measures growth. No production action, paid request, account connection or model benchmark was performed. All numeric pilot settings are proposals to fix before seeing trial outcomes.
 
 **Owner-facing result.** Lead with the estimated extra organic sessions caused by the action across affected sites, the time window, daily equivalent and uncertainty interval. Show the separate gain from choosing AI over rules. Where the comparison or attribution is missing, label the increment unknown and show observed counts separately. A returning visitor can generate an additional session. A first-time visitor may have arrived without the action.
@@ -52,7 +54,7 @@
 
 **Confirmatory design.** Freeze both recommendations for each group before assignment. Randomly permute A, R and deferred D within every triplet using a recorded seed. Each group has probability 1/3 for each arm. D receives no discretionary change. No group is denied an urgent safety fix. Keep an equal opportunity budget and review standard. Log overrides, non-delivery, wait choices and costs. Charge each deployed policy its real operating costs, including model calls and review. Track duplicate shadow work as study overhead separately. If only two arms are affordable, randomize A versus R and explicitly give up the absolute growth claim.
 
-**Before exposure.** Seal the cohort manifest, time cutoffs, primary metric, contrasts, assignment procedure, exclusion rules, spending cap, safety triggers and analysis method in a dated record. Record who can stop and restore. Verify that only the intended title changed and every visitor sees the same version for that URL. On a wrong entity, broken page or unapproved difference, stop and follow the [recovery procedure](ARCHITECTURE_OPTIONS.md).
+**Before exposure.** Seal the cohort manifest, time cutoffs, primary metric, contrasts, assignment procedure, exclusion rules, spending cap, safety triggers and analysis method in a dated record. Record who can stop and restore. Verify that only the intended title changed and every visitor sees the same version for that URL. On a wrong entity, broken page or unapproved difference, stop and use an independently approved recovery procedure.
 
 **Timing.** Use common scheduled starts within blocks. An illustrative design uses 28 days before and 28 days after assignment plus a separately estimated delay for reporting revisions. Set the actual window from Gate 1 and preflight. Include unfetched and unmodified assignments. Record rendered version and verified recrawl as mechanism checks. Starting the clock only after observed recrawl would select on a post-assignment event. No weekly efficacy peeking. Stop early for safety under predefined thresholds and report the interruption.
 

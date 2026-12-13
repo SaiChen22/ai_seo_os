@@ -8,7 +8,7 @@ import socket
 import sys
 import time
 
-from seo_os.public_http import allowed, fetch, now, save
+from .public_http import allowed, fetch, now, save
 
 HERE = Path(__file__).resolve().parent
 

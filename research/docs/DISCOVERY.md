@@ -1,5 +1,7 @@
 # Discovery | Which decisions bring more search traffic?
 
+> Historical study only. These proposals have no current authority.
+
 **Owner-confirmed goal · Incremental traffic.** Maximize additional visits within budget. For SEO, use extra organic search sessions across owned sites relative to a credible no-action comparison. Report total and per-day lift over a fixed horizon with uncertainty. The owner confirmed genuine incremental organic search traffic as the sole goal. The numeric target remains open. Show mainland China and mobile Baidu separately where supported. Keep IP, UV and PV as diagnostics. No lead, sale or revenue feed is required.
 
 **First decision · 2026-12-12.** Identify which existing host, entry page and search demand deserve the next unit of work. If no host has measurable organic entries, investigate discovery and measurement first. Expansion to additional domains needs evidence that total traffic can grow.
@@ -75,5 +77,3 @@
 2. **H · Is there a real allocation choice?** If all useful fixes are mandatory, every candidate fits the budget, or AI and rules choose identically, skip the allocator. Validate opportunity supply and disagreement first.
 3. **H · Is the difference measurable?** If plausible gains are smaller than collection error, spillover or the detectable effect within budget, choose a better instrumented cohort or stop. Traffic volume alone cannot establish independent sample size.
 4. **H · Does learning help?** If a frozen strategy matches the updated one for traffic at the same budget on fresh cohorts, retain the simpler policy. Repeated explanations are insufficient.
-
-[Architecture choices](ARCHITECTURE_OPTIONS.md) implement these constraints. [Validation gates](VALIDATION_PLAN.md) specify what would change the decision.

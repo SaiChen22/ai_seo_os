@@ -1,22 +1,22 @@
-# SEO field research · Phase 1
+# Historical SEO research
 
 [Competitor findings](field/REPORT.md) · [Joined observations](field/domains.csv) · [Capability matrix](market/DATA_CAPABILITY_MATRIX.md) · [Ranked hypotheses and trials](EXPERIMENTS.md) · [First-party integration](firstparty/README.md) · [History and registration](history/README.md)
 
 [Follow-up · 51.LA session reconciliation and four additional domains](field/FOLLOWUP.md) · [Recomputed evidence](field/followup.json)
 
-[Discovery](docs/DISCOVERY.md) · [Original options](docs/ARCHITECTURE_OPTIONS.md) · [Prior validation plan](docs/VALIDATION_PLAN.md)
+[Discovery](docs/DISCOVERY.md) · [Prior validation plan](docs/VALIDATION_PLAN.md)
 
-These are historical findings and proposals. Current work is in the [backlog](../docs/BACKLOG.md).
+This material records earlier investigations. Its hypotheses, tools and proposed tests do not constrain product design or authorize fresh collection.
 
 ## Offline reproduction
 
 Run from the repository root. All historical evidence links here refer to a private overlay. Frozen paths in manifests resolve against this directory or the manifest's original subdirectory. The archive check copies the study to temporary storage before regenerating five outputs. Direct study commands can overwrite derived results. Use them only on an expendable copy.
 
 ```sh
-.venv/bin/python -m scripts.check_archive
+.venv/bin/python -m research.check_archive
 .venv/bin/python -m unittest discover -s research -t .
 .venv/bin/python -m research.firstparty.import_traffic research/firstparty/fixtures/synthetic_sessions.csv --source-name synthetic --timezone Asia/Shanghai
-.venv/bin/python -m seo_os.lift research/firstparty/fixtures/synthetic_blocks.csv
+.venv/bin/python -m research.firstparty.lift research/firstparty/fixtures/synthetic_blocks.csv
 ```
 
 The fixtures demonstrate calculations only. [Owner aggregate results](field/owner/summary.json) intentionally preserve unknown session counts. [Screen readings](field/screens.json) contain a manual selection of cells and hashes of the five user attachments. Originals remain with the user because screenshots contain account information.

@@ -6,11 +6,10 @@ import subprocess
 import sys
 import tempfile
 
-from seo_os.paths import ROOT
 
 
 def main():
-    study = ROOT / "research"
+    study = Path(__file__).resolve().parent
     outputs = (
         "field/comparison.json",
         "history/evidence/archive_comparison.json",

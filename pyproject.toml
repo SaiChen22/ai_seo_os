@@ -1,13 +1,10 @@
 [project]
-name = "seo-os"
+name = "ai-seo-os"
 version = "0.1.0"
 requires-python = ">=3.14,<3.15"
+# Local SDK verification only. Research tools use the standard library.
 dependencies = [
-    "beautifulsoup4==4.15.0",
-    "httpx==0.29.0",
-    "httpx2==2.18.1",
     "microsoft-copilot-sdk==2.0.12",
-    "openai==3.68.0",
     "pydantic==2.14.4",
 ]
 
