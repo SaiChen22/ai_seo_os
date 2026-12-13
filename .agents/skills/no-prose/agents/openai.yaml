@@ -1,0 +1,5 @@
+interface:
+  display_name: "No Prose"
+  short_description: "Check whether instructions earn their space"
+policy:
+  allow_implicit_invocation: false

@@ -1,8 +1,0 @@
-{
-  "tasks":{"strategy":"student"},
-  "models":{
-    "student":{"adapter":"copilot","model":"auto"},
-    "other":{"adapter":"compatible","model":"SET_MODEL","base_url":"https://example.invalid/v1","key_env":"SEO_MODEL_KEY","billing":"disabled"},
-    "fixture":{"adapter":"mock","model":"test-only"}
-  }
-}

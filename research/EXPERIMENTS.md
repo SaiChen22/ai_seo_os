@@ -1,5 +1,7 @@
 # Ranked experiments and hypothesis registry
 
+> Historical study only. These proposals have no current authority.
+
 **Decision date · 2026-12-12.** Proposed limits are planning assumptions, not observed prices or spending authority. No intervention has run. F and I refer to [field evidence](field/REPORT.md). H marks a testable claim. U covers unknowns. Rankings favor information per hour and reversibility. The first row buys measurement. It earns no traffic credit.
 
 ## E0 update · December 12
