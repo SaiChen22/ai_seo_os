@@ -4,6 +4,7 @@ Use one row per independently verifiable outcome. States are Todo, In Progress, 
 
 | ID | Title | Priority | Status | Objective | Dependencies | Acceptance criteria | Branch | Commit |
 |---|---|---|---|---|---|---|---|---|
+| ENG-03 | Project skills | P0 | Done | Make the 14 requested skills available in this checkout | Reviewed upstream sources | Exact names, local references, attribution and offline validation, no global writes | chore/eng-03-project-skills | f182126 |
 | ENG-01 | Isolate the application | P0 | Done | Preserve history and make replay portable | Reviewed baseline | All original tests pass with archive, two previews match, private files retain hashes, clean export replays offline | refactor/repository-structure | be54666, 4dc930e |
 | ENG-02 | Establish repository workflow | P0 | Done | Make sessions resumable | ENG-01 | Startup and completion rules documented, architecture matches code, roadmap and handoff linked, decision and recovery records verified | refactor/repository-structure | bd802f7 |
 | OBS-01 | Validate portfolio entry accounting offline | P0 | Todo | Detect double counting before attributing lift | Phase 3 resumption | Known-truth fixtures cover a cross-host transfer, paid visit, crawler, direct, unknown and missing day. Count the eligible session once and reject incomplete inference. No live access. | obs/entry-accounting | — |
